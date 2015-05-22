@@ -1,0 +1,1 @@
+This is a temporary workaround to the permissions creation error. to create permissions for users enter a row in the permissions table with values of 1 in all fields except for callsign, access, and idpermissions. for callsign enter the callsign of the station, access use '2' if there is no permission of that value assigned for that particular station.
