@@ -15,9 +15,9 @@ Access to the Library API is available at API/library/
     * 2 = review
     * 3 = damaged/destroyed/lost
 
-**API/library/artist/<artist>** will list all entries for <artist> and return all database information for that artist
+**API/library/artist/\<artist>** will list all entries for <artist> and return all database information for that artist
 
-**API/library/<artist>/<album>** will list all entries for <artist> and return all database information for the specified artist and album combination
+**API/library/\<artist>/\<album>** will list all entries for <artist> and return all database information for the specified artist and album combination
 
 ####OPTIONS####
 exact can be passed to force a more exact search (restricted wildcard) passing 1 will enable the strict search
