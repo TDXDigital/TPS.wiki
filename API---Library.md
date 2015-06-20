@@ -23,6 +23,6 @@ Access to the Library API is available at API/library/
 exact can be passed to force a more exact search (restricted wildcard) passing 1 will enable the strict search  
   
 eg.  
-``` API/library/hawksley%20workman/old%20cheetah/?exact=1 ```
-or
+``` API/library/hawksley%20workman/old%20cheetah/?exact=1 ```  
+or  
 ``` API/library/401251/?exact=1 ```
