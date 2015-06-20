@@ -1,3 +1,5 @@
+NOTE: ALL API CALLS MUST BE WITH SESSION SET (LOGIN COMPLETED)
+
 ##Library##
 ###Queries###
 
