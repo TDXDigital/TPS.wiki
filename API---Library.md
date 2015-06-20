@@ -4,7 +4,7 @@ _** query only_
 
 Access to the Library API is available at API/library/
 
-querying API/library/ will list all entries limited to Refcode, artist, album, and status
+**API/library/** will list all entries limited to Refcode, artist, album, and status
 * Refcode is the unique identifier for each entry in the database
 * artist is the artist entry as entered into the database
 * album is the album name as entered
@@ -14,3 +14,13 @@ querying API/library/ will list all entries limited to Refcode, artist, album, a
     * 1 = accepted
     * 2 = review
     * 3 = damaged/destroyed/lost
+
+**API/library/artist/<artist>** will list all entries for <artist> and return all database information for that artist
+
+**API/library/<artist>/<album>** will list all entries for <artist> and return all database information for the specified artist and album combination
+
+##OPTIONS##
+exact can be passed to force a more exact search (restricted wildcard) passing 1 will enable the strict search
+``` API/library/hawksley%20workman/old%20cheetah/?exact=1 ```
+or
+``` API/library/401251/?exact=1 ```
