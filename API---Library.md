@@ -1,6 +1,6 @@
-## API overview ##
-####Library####
-_** query only_
+# API overview #
+##Library##
+###Queries###
 
 Access to the Library API is available at API/library/
 
@@ -19,7 +19,7 @@ Access to the Library API is available at API/library/
 
 **API/library/<artist>/<album>** will list all entries for <artist> and return all database information for the specified artist and album combination
 
-##OPTIONS##
+####OPTIONS####
 exact can be passed to force a more exact search (restricted wildcard) passing 1 will enable the strict search
 ``` API/library/hawksley%20workman/old%20cheetah/?exact=1 ```
 or
