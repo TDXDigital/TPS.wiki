@@ -1,4 +1,3 @@
-# API overview #
 ##Library##
 ###Queries###
 
