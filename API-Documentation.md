@@ -13,7 +13,7 @@ Access to the Library API is available at API/library/
     * NULL = no data
     * 0 = rejected
     * 1 = accepted
-    * 2 = review
+    * 2 = review [currently unused]
     * 3 = damaged/destroyed/lost
 
 **API/library/artist/\<artist>** will list all entries for <artist> and return all database information for that artist
